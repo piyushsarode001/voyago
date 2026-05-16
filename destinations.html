@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations — Voyago</title>
+  <meta name="description" content="Explore 120+ handpicked travel destinations across Asia, Europe, the Americas, and beyond." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <div class="container">
+    <a href="../index.html" class="navbar-logo">Voy<span>ago</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="destinations.html" class="active">Destinations</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="booking.html" class="btn btn-primary" style="padding:10px 22px;border-radius:50px;">Book Now</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- ── PAGE BANNER ── -->
+<section class="page-banner">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a> › <span>Destinations</span>
+    </div>
+    <h1>Explore the World</h1>
+    <p>120+ destinations across 6 continents — find your perfect getaway.</p>
+  </div>
+</section>
+
+<!-- ── DESTINATIONS ── -->
+<section class="section">
+  <div class="container">
+
+    <!-- Region Filters -->
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">🌍 All</button>
+      <button class="filter-tab" data-filter="asia">🌏 Asia</button>
+      <button class="filter-tab" data-filter="europe">🏰 Europe</button>
+      <button class="filter-tab" data-filter="maldives">🏝️ Islands</button>
+      <button class="filter-tab" data-filter="adventure">🏔️ Adventure</button>
+      <button class="filter-tab" data-filter="middle-east">🕌 Middle East</button>
+    </div>
+
+    <div class="dest-grid">
+
+      <div class="dest-card fade-in" data-cat="asia">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#0077B6,#00B4D8);display:flex;align-items:center;justify-content:center;font-size:5rem;">🏝️</div>
+          <span class="dest-tag">Asia</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Bali, Indonesia</h3>
+          <p>Lush rice terraces, ancient temples, and world-class surfing beaches.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹42,999 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.9</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in" data-cat="europe">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#D4A843,#E07A5F);display:flex;align-items:center;justify-content:center;font-size:5rem;">🗼</div>
+          <span class="dest-tag">Europe</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Paris, France</h3>
+          <p>Art, culture, haute cuisine, and that iconic iron tower.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹89,500 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.8</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in" data-cat="adventure">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#2D6A4F,#52B788);display:flex;align-items:center;justify-content:center;font-size:5rem;">🏔️</div>
+          <span class="dest-tag">Adventure</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Swiss Alps, Switzerland</h3>
+          <p>Snow-capped peaks, pristine lakes, and cosy mountain chalets.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹1,24,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.9</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in" data-cat="europe">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#E07A5F,#C9184A);display:flex;align-items:center;justify-content:center;font-size:5rem;">🌅</div>
+          <span class="dest-tag">Europe</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Santorini, Greece</h3>
+          <p>Whitewashed cliffs, deep blue waters, and spectacular sunsets.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹98,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.9</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in" data-cat="middle-east">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#F4A261,#E76F51);display:flex;align-items:center;justify-content:center;font-size:5rem;">🏙️</div>
+          <span class="dest-tag">Middle East</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Dubai, UAE</h3>
+          <p>Futuristic skyline, desert safaris, and luxury shopping malls.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹65,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.7</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in" data-cat="asia">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#3D405B,#81B29A);display:flex;align-items:center;justify-content:center;font-size:5rem;">⛩️</div>
+          <span class="dest-tag">Asia</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Kyoto, Japan</h3>
+          <p>Timeless temples, cherry blossoms, and geisha districts.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹1,10,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 5.0</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in" data-cat="maldives">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#06AED5,#086788);display:flex;align-items:center;justify-content:center;font-size:5rem;">🌊</div>
+          <span class="dest-tag">Islands</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Maldives</h3>
+          <p>Overwater bungalows, crystal lagoons, and vibrant coral reefs.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹1,55,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 5.0</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in" data-cat="asia">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#7209B7,#480CA8);display:flex;align-items:center;justify-content:center;font-size:5rem;">🏯</div>
+          <span class="dest-tag">Asia</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Bangkok, Thailand</h3>
+          <p>Ornate temples, vibrant street food, and wild nightlife.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹38,500 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.7</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in" data-cat="europe">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#B5838D,#6D6875);display:flex;align-items:center;justify-content:center;font-size:5rem;">🎭</div>
+          <span class="dest-tag">Europe</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Rome, Italy</h3>
+          <p>Ancient ruins, world-class museums, and legendary Italian cuisine.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹85,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.8</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="section-sm" style="background:var(--sand);text-align:center;">
+  <div class="container">
+    <h2 class="fade-in">Can't decide? Let us help.</h2>
+    <p style="margin:12px auto 28px;max-width:480px;" class="fade-in">Our travel experts will craft the perfect itinerary just for you.</p>
+    <a href="contact.html" class="btn btn-primary fade-in">Talk to an Expert</a>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Voy<span>ago</span></div>
+        <p class="footer-desc">Crafting unforgettable travel experiences since 2010.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a href="booking.html">Book a Trip</a>
+        <a href="about.html">About Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="contact.html">Contact Us</a>
+        <a href="#">FAQ</a>
+        <a href="#">Cancellation Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+911800123456">📞 1800-123-456</a>
+        <a href="mailto:hello@voyago.in">✉️ hello@voyago.in</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Voyago Travel Agency. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

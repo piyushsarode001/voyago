@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voyago — Your World Awaits</title>
+  <meta name="description" content="Voyago Travel Agency — discover curated tours, flights, hotels and unforgettable experiences worldwide." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="navbar-logo">Voy<span>ago</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="pages/destinations.html">Destinations</a></li>
+      <li><a href="pages/packages.html">Packages</a></li>
+      <li><a href="pages/about.html">About</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+      <li><a href="pages/booking.html" class="btn btn-primary" style="padding:10px 22px;border-radius:50px;">Book Now</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">✈️ &nbsp;Trusted by 50,000+ Travellers</div>
+      <h1>Discover the World with <em>Voyago</em></h1>
+      <p>Handcrafted journeys, unbeatable prices, and memories that last a lifetime. Let us take you somewhere extraordinary.</p>
+      <div class="hero-ctas">
+        <a href="pages/packages.html" class="btn btn-coral">Explore Packages</a>
+        <a href="pages/destinations.html" class="btn btn-outline" style="border-color:rgba(255,255,255,0.5);color:#fff;">View Destinations</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-float">
+    <div class="float-card">
+      <div class="fc-icon">🗺️</div>
+      <div class="fc-num">120+</div>
+      <div class="fc-lbl">Destinations</div>
+    </div>
+    <div class="float-card">
+      <div class="fc-icon">⭐</div>
+      <div class="fc-num">4.9</div>
+      <div class="fc-lbl">Rating</div>
+    </div>
+    <div class="float-card">
+      <div class="fc-icon">🏖️</div>
+      <div class="fc-num">340+</div>
+      <div class="fc-lbl">Tour Packages</div>
+    </div>
+    <div class="float-card">
+      <div class="fc-icon">😊</div>
+      <div class="fc-num">50K+</div>
+      <div class="fc-lbl">Happy Clients</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SEARCH BAR ── -->
+<section class="search-section section-sm">
+  <div class="container">
+    <form class="search-box" id="searchForm">
+      <div class="search-field">
+        <label for="destination">Destination</label>
+        <input type="text" id="destination" placeholder="Where to? e.g. Bali, Paris…" />
+      </div>
+      <div class="search-field">
+        <label for="departure">Departure Date</label>
+        <input type="date" id="departure" />
+      </div>
+      <div class="search-field">
+        <label for="travelers">Travellers</label>
+        <select id="travelers">
+          <option>1 Adult</option>
+          <option>2 Adults</option>
+          <option>2 Adults + 1 Child</option>
+          <option>2 Adults + 2 Children</option>
+          <option>Group (5+)</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary" style="white-space:nowrap;">Search ✈️</button>
+    </form>
+  </div>
+</section>
+
+<!-- ── POPULAR DESTINATIONS ── -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <p class="eyebrow">Trending Now</p>
+      <h2>Popular Destinations</h2>
+      <p>From tropical beaches to ancient cities — explore our most-loved destinations around the globe.</p>
+    </div>
+    <div class="dest-grid">
+
+      <a href="pages/destinations.html" class="dest-card fade-in">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#0077B6,#00B4D8);display:flex;align-items:center;justify-content:center;font-size:5rem;">🏝️</div>
+          <span class="dest-tag">Beach</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Bali, Indonesia</h3>
+          <p>Lush rice terraces, ancient temples, and world-class surfing.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹42,999 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.9</div>
+          </div>
+        </div>
+      </a>
+
+      <a href="pages/destinations.html" class="dest-card fade-in">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#D4A843,#E07A5F);display:flex;align-items:center;justify-content:center;font-size:5rem;">🗼</div>
+          <span class="dest-tag">City Break</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Paris, France</h3>
+          <p>Art, culture, haute cuisine, and that iconic iron tower.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹89,500 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.8</div>
+          </div>
+        </div>
+      </a>
+
+      <a href="pages/destinations.html" class="dest-card fade-in">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#2D6A4F,#52B788);display:flex;align-items:center;justify-content:center;font-size:5rem;">🏔️</div>
+          <span class="dest-tag">Adventure</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Swiss Alps, Switzerland</h3>
+          <p>Snow-capped peaks, pristine lakes, and cosy mountain chalets.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹1,24,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.9</div>
+          </div>
+        </div>
+      </a>
+
+      <a href="pages/destinations.html" class="dest-card fade-in">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#E07A5F,#C9184A);display:flex;align-items:center;justify-content:center;font-size:5rem;">🌅</div>
+          <span class="dest-tag">Romantic</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Santorini, Greece</h3>
+          <p>Whitewashed cliffs, deep blue waters, and spectacular sunsets.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹98,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.9</div>
+          </div>
+        </div>
+      </a>
+
+      <a href="pages/destinations.html" class="dest-card fade-in">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#F4A261,#E76F51);display:flex;align-items:center;justify-content:center;font-size:5rem;">🏜️</div>
+          <span class="dest-tag">Desert Safari</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Dubai, UAE</h3>
+          <p>Futuristic skyline, desert safaris, and luxury shopping.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹65,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 4.7</div>
+          </div>
+        </div>
+      </a>
+
+      <a href="pages/destinations.html" class="dest-card fade-in">
+        <div class="dest-card-img">
+          <div class="dest-bg" style="background:linear-gradient(135deg,#3D405B,#81B29A);display:flex;align-items:center;justify-content:center;font-size:5rem;">⛩️</div>
+          <span class="dest-tag">Cultural</span>
+        </div>
+        <div class="dest-card-body">
+          <h3>Kyoto, Japan</h3>
+          <p>Timeless temples, cherry blossoms, and geisha districts.</p>
+          <div class="dest-meta">
+            <div class="dest-price">₹1,10,000 <span>/ person</span></div>
+            <div class="dest-rating">⭐ 5.0</div>
+          </div>
+        </div>
+      </a>
+
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="pages/destinations.html" class="btn btn-outline">View All Destinations →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY VOYAGO ── -->
+<section class="section" style="background:var(--sand);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <p class="eyebrow">Why Choose Us</p>
+      <h2>Travel Smarter with Voyago</h2>
+      <p>We handle every detail so you can focus on the experience.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-in">
+        <div class="why-icon">🛡️</div>
+        <h3>Safe & Secure Booking</h3>
+        <p>Your payments and personal data are protected with bank-grade SSL encryption at every step.</p>
+      </div>
+      <div class="why-card fade-in">
+        <div class="why-icon">💰</div>
+        <h3>Best Price Guarantee</h3>
+        <p>Found a lower price elsewhere? We'll match it and give you an extra 5% off. No questions asked.</p>
+      </div>
+      <div class="why-card fade-in">
+        <div class="why-icon">🕐</div>
+        <h3>24/7 Support</h3>
+        <p>Our travel experts are always one call or chat away — wherever you are in the world.</p>
+      </div>
+      <div class="why-card fade-in">
+        <div class="why-icon">🎯</div>
+        <h3>Tailor-Made Tours</h3>
+        <p>Every itinerary is customised to your style, pace, and preferences. No cookie-cutter trips here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <p class="eyebrow">Happy Travellers</p>
+      <h2>What Our Clients Say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-in">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Voyago planned our honeymoon in Santorini and it was absolutely magical. Every detail was perfect — the villa, the private sunset cruise, everything!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩</div>
+          <div>
+            <div class="testi-name">Priya Mehta</div>
+            <div class="testi-place">Mumbai, India</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Best Bali package I've found. The guided tours, the stays, the airport transfers — everything was seamless. Will definitely book again!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👨</div>
+          <div>
+            <div class="testi-name">Rahul Sharma</div>
+            <div class="testi-place">Bangalore, India</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Our family trip to Switzerland was a dream. The kids loved every moment and we felt completely taken care of. Voyago exceeded all expectations."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👨‍👩‍👧</div>
+          <div>
+            <div class="testi-name">Anita & Rajesh Patel</div>
+            <div class="testi-place">Pune, India</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BANNER ── -->
+<section class="section" style="background:linear-gradient(135deg,#0077B6,#023E8A);text-align:center;">
+  <div class="container">
+    <h2 style="color:#fff;margin-bottom:16px;" class="fade-in">Ready for Your Next Adventure?</h2>
+    <p style="color:rgba(255,255,255,0.75);margin-bottom:32px;font-size:1.05rem;" class="fade-in">Join 50,000+ travellers who've explored the world with Voyago.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;" class="fade-in">
+      <a href="pages/booking.html" class="btn btn-coral">Book Now</a>
+      <a href="pages/contact.html" class="btn btn-outline" style="border-color:rgba(255,255,255,0.5);color:#fff;">Talk to an Expert</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Voy<span>ago</span></div>
+        <p class="footer-desc">Crafting unforgettable travel experiences since 2010. Your trusted partner for adventures near and far.</p>
+        <div class="socials" style="margin-top:20px;">
+          <a href="#" class="social-btn">📘</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">🐦</a>
+          <a href="#" class="social-btn">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="pages/destinations.html">Destinations</a>
+        <a href="pages/packages.html">Tour Packages</a>
+        <a href="pages/booking.html">Book a Trip</a>
+        <a href="pages/about.html">About Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="pages/contact.html">Contact Us</a>
+        <a href="#">FAQ</a>
+        <a href="#">Cancellation Policy</a>
+        <a href="#">Travel Insurance</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+911800123456">📞 1800-123-456</a>
+        <a href="mailto:hello@voyago.in">✉️ hello@voyago.in</a>
+        <a href="#">📍 Pune, Maharashtra, India</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Voyago Travel Agency. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
